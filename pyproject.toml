@@ -1,0 +1,49 @@
+[build-system]
+requires = ["setuptools>=68.0"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "pr-lens"
+version = "0.1.0"
+description = "Zero-LLM deterministic git diff summarizer that classifies risky changes (migrations, CI edits, deleted tests, unsafe patterns) into a PR checklist."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.10"
+authors = [
+    { name = "Rasmi Ranjan Sahoo" },
+]
+keywords = [
+    "git",
+    "pull-request",
+    "diff",
+    "code-review",
+    "ci",
+    "checklist",
+    "security",
+    "cli",
+]
+classifiers = [
+    "Development Status :: 4 - Beta",
+    "Environment :: Console",
+    "Intended Audience :: Developers",
+    "Operating System :: OS Independent",
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+    "Topic :: Software Development :: Quality Assurance",
+]
+dependencies = []
+
+[project.urls]
+Homepage = "https://github.com/rasmis1235/pr-lens"
+Repository = "https://github.com/rasmis1235/pr-lens"
+Issues = "https://github.com/rasmis1235/pr-lens/issues"
+
+[project.scripts]
+pr-lens = "pr_lens.cli:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
